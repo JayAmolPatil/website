@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amazon Services — Overview</title>
+  <meta name="description" content="A clean one-page showcase of Amazon services (AWS, Prime, Alexa, Kindle, Music)." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ff9900;--muted:#9aa6b2;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;color:#e6eef6;background:linear-gradient(180deg,#071028 0%, #071a2e 100%);}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;background:var(--accent);display:inline-grid;place-items:center;border-radius:8px;color:#071726;font-weight:700}
+    nav a{color:#cfe6ff;text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;padding:36px 0}
+    .hero h1{font-size:2.1rem;margin:0;color:#fff}
+    .hero p{color:var(--muted);margin:12px 0 20px}
+    .btn{background:var(--accent);color:#071726;padding:10px 16px;border-radius:8px;border:0;font-weight:700;cursor:pointer}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6);}
+    .card h3{margin:0 0 8px;color:#fff}
+    .card p{margin:0;color:var(--muted);font-size:0.95rem}
+    .side-panel{background:linear-gradient(180deg,rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;color:#d8eefc}
+    .feature-list{display:grid;gap:10px;margin-top:12px}
+    .feature{display:flex;gap:12px;align-items:flex-start}
+    .feature .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:6px}
+    .services{margin-top:36px}
+    .service-item{display:flex;gap:16px;align-items:flex-start;padding:18px;background:var(--glass);border-radius:10px;margin-bottom:12px}
+    .service-item h4{margin:0;color:#fff}
+    .service-desc{color:var(--muted);font-size:0.95rem}
+    footer{margin-top:40px;padding:18px 0;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.cards{grid-template-columns:1fr;}.grid-2{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">A</div>
+        <div>
+          <div style="font-weight:800;color:#fff">Amazon Services</div>
+          <div style="font-size:12px;color:var(--muted)">Cloud, Media & Devices</div>
+        </div>
+      </div>
+      <!-- <nav aria-label="Main navigation">
+        <a href="#cloud">Cloud</a>
+        <a href="#media">Media</a>
+        <a href="#devices">Devices</a>
+        <a href="#contact">Contact</a>
+      </nav> -->
+    </header>
+
+    
+    <main>
+      <section id="cloud" class="services" aria-labelledby="cloud-title">
+        <h2 id="cloud-title" style="color:#fff">AWS — Cloud Services</h2>
+        <div class="service-item">
+          <div style="width:64px;height:64px;border-radius:12px;background:#062030;display:grid;place-items:center;color:var(--accent);font-weight:800">EC2</div>
+          <div>
+            <h4>Amazon EC2</h4>
+            <div class="service-desc">Resizable compute capacity in the cloud. Choose instances optimized for compute, memory, GPU, or burstable workloads.</div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div style="width:64px;height:64px;border-radius:12px;background:#062030;display:grid;place-items:center;color:var(--accent);font-weight:800">S3</div>
+          <div>
+            <h4>Amazon S3</h4>
+            <div class="service-desc">Durable object storage for backups, static websites, and data lakes. Multiple storage classes for cost control.</div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div style="width:64px;height:64px;border-radius:12px;background:#062030;display:grid;place-items:center;color:var(--accent);font-weight:800">RDS</div>
+          <div>
+            <h4>Amazon RDS</h4>
+            <div class="service-desc">Managed relational databases with automated backups, scaling, and Multi-AZ availability.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="media" class="services" aria-labelledby="media-title">
+        <h2 id="media-title" style="color:#fff;margin-top:22px">Media & Consumer Services</h2>
+        <div class="service-item">
+          <div style="width:64px;height:64px;border-radius:12px;background:#062030;display:grid;place-items:center;color:var(--accent);font-weight:800">Prime</div>
+          <div>
+            <h4>Amazon Prime</h4>
+            <div class="service-desc">Fast delivery, Prime Video, Prime Music, exclusive shopping and family benefits.</div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div style="width:64px;height:64px;border-radius:12px;background:#062030;display:grid;place-items:center;color:var(--accent);font-weight:800">Kindle</div>
+          <div>
+            <h4>Amazon Kindle</h4>
+            <div class="service-desc">E-readers and Kindle Store with millions of books and features like Whispersync and Kindle Unlimited.</div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div style="width:64px;height:64px;border-radius:12px;background:#062030;display:grid;place-items:center;color:var(--accent);font-weight:800">Music</div>
+          <div>
+            <h4>Amazon Music</h4>
+            <div class="service-desc">Streaming service with curated playlists, offline playback, and HD audio tiers.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="devices" class="services" aria-labelledby="devices-title">
+        <h2 id="devices-title" style="color:#fff;margin-top:22px">Devices & Smart Home</h2>
+        <div class="grid-2">
+          <div class="service-item">
+            <div style="width:64px;height:64px;border-radius:12px;background:#062030;display:grid;place-items:center;color:var(--accent);font-weight:800">Alexa</div>
+            <div>
+              <h4>Amazon Alexa</h4>
+              <div class="service-desc">Voice assistant with thousands of skills, routines, and smart home integrations for hands-free control.</div>
+            </div>
+          </div>
+
+          <div class="service-item">
+            <div style="width:64px;height:64px;border-radius:12px;background:#062030;display:grid;place-items:center;color:var(--accent);font-weight:800">Echo</div>
+            <div>
+              <h4>Amazon Echo</h4>
+              <div class="service-desc">Smart speakers and displays powered by Alexa for music, calls, information, and home automation.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <section id="contact" style="margin-top:28px" aria-labelledby="contact-title">
+        <h2 id="contact-title" style="color:#fff">Contact & Trial</h2>
+        <p style="color:var(--muted)">Want to learn more or start a trial? Drop us a message and we'll help you choose the right service.</p>
+        <form onsubmit="event.preventDefault();alert('Thanks! We will contact you shortly.');" style="display:flex;gap:10px;flex-wrap:wrap">
+          <input placeholder="Your name" required style="padding:10px;border-radius:8px;border:0;background:rgba(255,255,255,0.03);color:#eaf6ff;flex:1;min-width:200px" />
+          <input type="email" placeholder="Email" required style="padding:10px;border-radius:8px;border:0;background:rgba(255,255,255,0.03);color:#eaf6ff;min-width:220px" />
+          <select required style="padding:10px;border-radius:8px;border:0;background:rgba(255,255,255,0.03);color:#eaf6ff">
+            <option value="">Choose service...</option>
+            <option>Amazon Web Services (AWS)</option>
+            <option>Amazon Prime / Media</option>
+            <option>Alexa / Devices</option>
+          </select>
+          <button class="btn" style="margin-left:auto">Send enquiry</button>
+        </form>
+      </section> -->
+    </main>
+
+    <!-- <footer>
+      <div>© <strong>Amazon Services</strong> — Overview</div>
+      <div style="font-size:13px;color:var(--muted)">Built for demo purposes • Responsive • Accessible</div>
+    </footer> -->
+  </div>
+</body>
+</html>
